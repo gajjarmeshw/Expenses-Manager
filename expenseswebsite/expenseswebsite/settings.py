@@ -80,10 +80,11 @@ WSGI_APPLICATION = 'expenseswebsite.wsgi.application'
 DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.postgresql',
-        'NAME': 'incomeexpensesdb',
+        'NAME': 'expenseswebsite',
         'USER': 'postgres',
-        'PASSWORD': 'a',
-        'HOST': 'localhost',
+        'PASSWORD': '***REMOVED***',
+        'HOST': '***REMOVED***',
+        'PORT': '5432',
     }
 }
 
