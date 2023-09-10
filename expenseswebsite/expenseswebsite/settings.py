@@ -79,8 +79,8 @@ WSGI_APPLICATION = 'expenseswebsite.wsgi.application'
 
 DATABASES = {
     'default': {
-        'ENGINE': 'django.db.backends.postgresql',
-        'NAME': 'expenseswebsite',
+        'ENGINE': 'django.db.backends.postgresql_psycopg2',
+        'NAME': 'demo',
         'USER': 'postgres',
         'PASSWORD': '***REMOVED***',
         'HOST': '***REMOVED***',
