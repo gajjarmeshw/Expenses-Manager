@@ -41,15 +41,20 @@ cd expenseswebsite
 ```
 pip install -r requirements.txt
 ```
-7. Apply the database migrations:
+7. Configure settings (optional). Copy `.env.example` and export the variables you need. With no `DB_HOST` set, the app uses a local SQLite database:
+```bash
+export DJANGO_SECRET_KEY=change-me
+export DB_HOST=your-postgres-host   # optional; otherwise SQLite
+```
+8. Apply the database migrations:
 ```
 python manage.py migrate
 ```
-8. Start the development server:
+9. Start the development server:
 ```
 python manage.py runserver
 ```
-9. Open your web browser and visit http://localhost:8000 to access the Expense Manager App.
+10. Open your web browser and visit http://localhost:8000 to access the Expense Manager App.
 
 Happy expense tracking!
 
